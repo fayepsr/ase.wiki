@@ -1,5 +1,3 @@
-# Microservice Overview
-
 Our application is structured into three microservices:
 
 ![](https://github.com/fayepsr/ase/blob/main/wiki_images/microservices.png)
