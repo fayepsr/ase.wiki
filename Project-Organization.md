@@ -45,6 +45,8 @@ You may find below some progressive Print Screens from our Trello Board.
 For this project, we decided to use a “trunk”-based versioning approach (e.g. see https://trunkbaseddevelopment.com/) as we wanted to keep the versioning as simple as possible. The idea is that short-lived branches are created for the development of a feature (feature-branches) and then directly pulled into the main branch when a feature is completed. Like this, the branches are kept very close to the main branch which reduces merge conflicts. In the beginning, we had a little bit of trouble with this approach because there were many changes on the main branch and the feature branches got out of sync very quickly. The approach worked better starting in the middle of April because there were not as many changes anymore that concerned the same code parts. Another problem was that we sometimes forgot to mention to our team mates on which branch we were currently working which sometimes caused confusion. Also, we should have deleted the branches more often. 
 
 # Timeline Overview
+![](https://github.com/fayepsr/ase/blob/main/wiki_images/Gantt1.png)
+![](https://github.com/fayepsr/ase/blob/main/wiki_images/Gantt2.png)
 ## February 28, 2022 → March 14, 2022
 This was our envisioning part. We had to study and reflect on the requirements of the project and decide on the technologies to use. We also decided on the above mentioned Scrum scheduling, the tools to use and our communication channels. An important decision made at this step was the branching model to use. 
 ## March 14, 2022 → March 28, 2022
