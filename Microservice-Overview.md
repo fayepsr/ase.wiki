@@ -28,6 +28,7 @@ curl --location --request POST 'http://localhost:8089/api/v1/finetune' \
 --form 'lang="python"' \
 --form 'code="cHJpbnQoIjEyMyIp"' \
 --form 'secret="XXXXXXXX"'
+
 Our local API: http://localhost:8089/api/v1
 Our public domain: https://ase-service-1.iugkfeabdb168.eu-central-1.cs.amazonlightsail.com/  
 
