@@ -8,3 +8,10 @@ Our public domain: https://ase-service-1.iugkfeabdb168.eu-central-1.cs.amazonlig
 
 Our demo frontend: https://container-service-2.iugkfeabdb168.eu-central-1.cs.amazonlightsail.com/
 
+Our demo docker-compose: - navigate to "src" folder in this repo and type "docker-compose up" (docker-compose.yml)
+-> frontend can be reached on http://localhost:3007
+-> php endpoint can be reached on http://localhost:8089/api/v1
+
+
+
+
