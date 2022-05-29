@@ -4,8 +4,14 @@ We decided to use scrum boards for this project. For each sprint, we created a n
 Timeline
 
 # Versioning
-
-
+![](https://github.com/fayepsr/ase/blob/main/wiki_images/Versioning.png)
+![](https://github.com/fayepsr/ase/blob/main/wiki_images/Versioning1.png)
+![](https://github.com/fayepsr/ase/blob/main/wiki_images/Versioning2.png)
+![](https://github.com/fayepsr/ase/blob/main/wiki_images/Versioning3.png)
+![](https://github.com/fayepsr/ase/blob/main/wiki_images/Versioning4.png)
+![](https://github.com/fayepsr/ase/blob/main/wiki_images/Versioning5.png)
+![](https://github.com/fayepsr/ase/blob/main/wiki_images/Versioning6.png)
+![](https://github.com/fayepsr/ase/blob/main/wiki_images/Versioning7.png)
 
 For this project, we decided to use a “trunk”-based versioning approach (e.g. see https://trunkbaseddevelopment.com/) as we wanted to keep the versioning as simple as possible. The idea is that short-lived branches are created for the development of a feature (feature-branches) and then directly pulled into the main branch when a feature is completed. Like this, the branches are kept very close to the main branch which reduces merge conflicts. In the beginning, we had a little bit of trouble with this approach because there were many changes on the main branch and the feature branches got out of sync very quickly. The approach worked better starting in the middle of April because there were not as many changes anymore that concerned the same code parts. Another problem was that we sometimes forgot to mention to our team mates on which branch we were currently working which sometimes caused confusion. Also, we should have deleted the branches more often. 
 
